@@ -1121,6 +1121,7 @@ cc_library_static {
     name: "aidl-analyzer-main",
     host_supported: true,
     vendor_available: true,
+    recovery_available: true,
     shared_libs: [
         "libbase",
         "libbinder",
